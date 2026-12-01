@@ -47,6 +47,30 @@
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "9202db70_bdec9a8a",
+        "filename": "proprietary-files.txt",
+        "patchSetId": 1
+      },
+      "lineNbr": 1429,
+      "author": {
+        "id": 13648
+      },
+      "writtenOn": "2026-12-01T11:53:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3a37393b_247fe94a",
+      "range": {
+        "startLine": 1415,
+        "startChar": 0,
+        "endLine": 1429,
+        "endChar": 31
+      },
+      "revId": "b2844076d1e2bb2ae2dd487d98b3aeeac6025da6",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d1d031f8_ef674a3f",

@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "848768f1_ce9a0c8c",
+        "filename": "proprietary-files.txt",
+        "patchSetId": 6
+      },
+      "lineNbr": 1426,
+      "author": {
+        "id": 13648
+      },
+      "writtenOn": "2026-12-01T11:53:18Z",
+      "side": 1,
+      "message": "Maybe you don\u0027t need all of this, since you already had local fw",
+      "range": {
+        "startLine": 1416,
+        "startChar": 0,
+        "endLine": 1426,
+        "endChar": 32
+      },
+      "revId": "fd59fa2b3207a57542b55447b11b47667a444f0c",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
