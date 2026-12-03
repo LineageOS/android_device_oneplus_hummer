@@ -64,7 +64,7 @@ PRODUCT_COPY_FILES += \
 
 # Sensors
 PRODUCT_PACKAGES += \
-    sensors.oplus
+    sensors.udfps
 
 # SecureElement
 PRODUCT_PACKAGES += \
