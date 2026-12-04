@@ -22,6 +22,30 @@
       },
       "revId": "fd59fa2b3207a57542b55447b11b47667a444f0c",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9ecd1158_e0399220",
+        "filename": "proprietary-files.txt",
+        "patchSetId": 6
+      },
+      "lineNbr": 1426,
+      "author": {
+        "id": 37504
+      },
+      "writtenOn": "2026-12-04T10:24:20Z",
+      "side": 1,
+      "message": "done",
+      "parentUuid": "848768f1_ce9a0c8c",
+      "range": {
+        "startLine": 1416,
+        "startChar": 0,
+        "endLine": 1426,
+        "endChar": 32
+      },
+      "revId": "fd59fa2b3207a57542b55447b11b47667a444f0c",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
