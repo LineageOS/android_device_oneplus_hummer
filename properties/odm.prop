@@ -7,9 +7,6 @@ vendor.display.force_lm_to_fb_config=1
 vendor.display.pdfr=1
 vendor.display.uir_support=1
 
-# Regional properties
-ro.product.property_source_order=odm,vendor,product,system_ext,system
-
 # Sensors
 ro.vendor.oplus.sensor.brl_receive=true
 ro.vendor.oplus.sensor.high_pwm_rgb=true
