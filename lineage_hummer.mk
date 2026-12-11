@@ -22,8 +22,8 @@ PRODUCT_MODEL := PKR110
 PRODUCT_GMS_CLIENTID_BASE := android-oneplus
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
-    BuildDesc="qssi-user 17 CP2A.260605.016 1793374473536 release-keys" \
-    BuildFingerprint=OnePlus/PKR110/OP60EBL1:17/AP3A.240617.008/V.33b0c14-cf643a-d39add:user/release-keys \
+    BuildDesc="qssi-user 17 CP2A.260605.016 1796033019610 release-keys" \
+    BuildFingerprint=OnePlus/PKR110/OP60EBL1:17/AP3A.240617.008/V.124f78d_15006a0_14f775b:user/release-keys \
     DeviceName=OP60EBL1 \
     DeviceProduct=PKR110 \
     SystemDevice=OP60EBL1 \
